@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Francisca_Larrain_20260703_HERPM1305_10" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/azul_corporativo</item>
+        <item name="colorOnPrimary">@color/blanco</item>
+        <item name="colorPrimaryContainer">@color/azul_claro</item>
+        <item name="colorSecondary">@color/acento_dorado</item>
+        <item name="android:statusBarColor">@color/azul_corporativo</item>
+        <item name="android:windowBackground">@color/fondo_app</item>
+    </style>
+
+    <style name="Theme.Francisca_Larrain_20260703_HERPM1305_10" parent="Base.Theme.Francisca_Larrain_20260703_HERPM1305_10" />
+</resources>

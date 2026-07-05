@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="azul_corporativo">#0D3B66</color>
+    <color name="azul_medio">#1B5A96</color>
+    <color name="azul_claro">#E8F0F8</color>
+    <color name="acento_dorado">#F4A825</color>
+    <color name="verde_entrada">#2E7D32</color>
+    <color name="rojo_salida">#C62828</color>
+    <color name="fondo_app">#F4F6F8</color>
+    <color name="blanco">#FFFFFF</color>
+    <color name="gris_texto">#5F6B7A</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
